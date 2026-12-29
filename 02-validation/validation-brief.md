@@ -4,32 +4,38 @@
 
 ## Scenario
 
-_____
+Scenario 04 · The Dashboard Nobody Reads
 
 ## Riskiest assumption
 
 _The one belief that, if false, sinks the idea._
 
-_____
+The data is all there, but insights are buried in the data, so they bounce.
 
 ## Hypothesis
 
-> We believe **[change]** will cause **[outcome]** for **[user]**. We'll know we're right when **[signal]**.
+> We believe **a first screen that leads with one headline metric, a plain-language takeaway, and one recommended action** will cause **users engage with the dashboard instead of bouncing or exporting the data** for **the people who should make decisions from it**. We'll know we're right when **bounce rate drops and the recommended action gets clicked**.
 
 ## Risk type
 
 - [ ] Value (do they want it?)
-- [ ] Usability (can they use it?)
+- [x] Usability (can they use it?)
 - [ ] Feasibility (can we build it?)
 
 ## Kill switch
 
 _The result that would make you stop or pivot._
 
-_____
+If a guided headline + action still bounces, the metric itself may be wrong, pivot.
 
 ## The three ingredients
 
-- **Real data (domain metrics):** _____
-- **User voice (verbatim quotes):** _____
+- **Real data (domain metrics):**
+  - 60%, Bounce rate: sessions under 15s with no interaction.
+  - 6 clicks, To reach the most-requested metric.
+  - 74%, Users who export to a spreadsheet to actually analyze.
+- **User voice (verbatim quotes):**
+  - "I open it, see twelve charts, and have no idea which one I'm supposed to act on. So I close it.", Marketing manager
+  - "The number I need is in there, but it takes six clicks and three filters to find it.", Growth analyst
+  - "It tells me *what* happened but never *what to do about it*. I still export to a spreadsheet to think.", Product lead
 - **Hypothesis (above):** ✓
